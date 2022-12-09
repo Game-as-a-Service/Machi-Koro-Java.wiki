@@ -1,0 +1,1 @@
+[Machi Koro - 所有卡牌資訊 & 遊戲規則整理](https://docs.google.com/spreadsheets/d/1ucocK5VUSQY012NtAm5wA-6MhMyPnd6gVoYr89UFikI/edit#gid=0) made by chanchan
