@@ -5,7 +5,7 @@
 
 ***
 
-- Establishments 英文名稱
+- Establishments 卡牌英文對照
 > ![MachiKoroEstablishments](https://user-images.githubusercontent.com/69746868/206838376-40ce5723-4370-4a9b-a1b2-24bef4c463c9.jpg)
-- Landmarks 英文名稱
+- Landmarks 卡牌英文對照
 > ![MachiKoroLandmarks](https://user-images.githubusercontent.com/69746868/206838387-296308e3-8f89-4022-adeb-e74fce74cb01.jpg)
