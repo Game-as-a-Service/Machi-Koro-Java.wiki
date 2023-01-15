@@ -10,3 +10,8 @@
 > ![MachiKoroEstablishments](https://user-images.githubusercontent.com/69746868/206838376-40ce5723-4370-4a9b-a1b2-24bef4c463c9.jpg)
 - Landmarks 卡牌英文對照
 > ![MachiKoroLandmarks](https://user-images.githubusercontent.com/69746868/206838387-296308e3-8f89-4022-adeb-e74fce74cb01.jpg)
+- UI 參考 from yucata
+![image](https://user-images.githubusercontent.com/69746868/212548522-61e65cca-2a74-46ec-ab85-d2b5b548272b.png)
+![image](https://user-images.githubusercontent.com/69746868/212548544-fe06fce8-5b37-49f0-a28f-349dee7655dd.png)
+![image](https://user-images.githubusercontent.com/69746868/212548566-49fdf09d-6777-40d6-bd20-06927815953e.png)
+![image](https://user-images.githubusercontent.com/69746868/212548580-c45f89f3-84e7-442d-80e5-c4a09785c8d0.png)
